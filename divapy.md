@@ -1,4 +1,4 @@
-_class_ divapy.[**Diva**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L36).()
+_class_ divapy.[**Diva**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L36)()
 
 ## Methods
 * [**get_audsom**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L65)
