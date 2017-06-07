@@ -1,2 +1,2 @@
-*[Basic Functions](https://github.com/yumilceh/divapy/wiki/)
+* _class_ divapy.[**Diva**](https://github.com/yumilceh/divapy/wiki/divapy)
 
