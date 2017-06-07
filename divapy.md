@@ -14,7 +14,7 @@ _class_ divapy.[**Diva**](https://github.com/yumilceh/divapy/blob/master/divapy.
 
 * [**get_sample**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L351)
   * Input arguments:
-    * _art_ n_articulators(13) [array] 
+    * _art_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; n_articulators(13) [array] 
   * Output arguments:
      *  _aud_  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; formant_frequencies(4) [array]
      *  _som_  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  somato_out(8) [array]
@@ -27,4 +27,24 @@ _class_ divapy.[**Diva**](https://github.com/yumilceh/divapy/blob/master/divapy.
     * _art_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; n_samples x n_articulators(13) [ndarray] 
   * Output arguments:
      *  _sound_  &nbsp;&nbsp;&nbsp; sound signal [array]
-  
+
+* [**get_sound**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L101)
+  * Input arguments:
+    * _art_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; n_samples x n_articulators(13) [ndarray] 
+  * Output arguments:
+     *  _sound_  &nbsp;&nbsp;&nbsp; sound signal [array]
+ 
+* [**plot_outline**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L728) 
+  * Input arguments:
+    * _art_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; n_samples x n_articulators(13) [ndarray]
+  * Key input arguments:
+    * axes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [matplotlib Axes] (_Default_=None)
+  * Output arguments (axes = None):
+    * fig [matplotlib Figure]
+    * axes [matplotlib Axes]
+
+* [**play_sound**](https://github.com/yumilceh/divapy/blob/master/divapy.py#L749) 
+  * Input arguments:
+    * _sound_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; sound signal [array]
+
+
